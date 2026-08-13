@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there! <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30">
-## I'm Saifeddine Triki — Full-Stack Developer 💻
+## I'm Saifeddin Triki — Full-Stack Developer 💻
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;React+%7C+React+Native+%7C+Node.js;Always+learning+new+things!" alt="Typing SVG" />
 
