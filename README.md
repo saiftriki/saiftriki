@@ -14,8 +14,6 @@
 <p>🎓 <b>CS student</b> at the Faculty of Sciences of Sfax — Tunisia</p>
 <p>🌐 Passionate about <b>full-stack web, mobile & desktop development</b></p>
 <p>🌱 Deep-diving into the <b>React ecosystem</b> and <b>modern JavaScript frameworks</b></p>
-<p>📱 Building cross-platform mobile apps with <b>React Native</b></p>
-<p>💻 Developing desktop applications using <b>Electron</b></p>
 <p>⚡ <b>Fun fact:</b> I turn coffee into code — and bugs into features!</p>
 
 ### 🎯 Current Focus
@@ -52,7 +50,7 @@
 
 ### Backend
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php" alt="Backend Skills" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Skills" />
 </p>
 
 ### Databases & Tools
@@ -70,12 +68,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saiftriki&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saiftriki&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165">
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saiftriki&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=saiftriki&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
