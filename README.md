@@ -9,12 +9,12 @@
 
 ---
 
-## 👨‍💻 About Me
+## 🙋🏻‍♂️ About Me
 
 <p>🎓 <b>CS student</b> at the Faculty of Sciences of Sfax — Tunisia</p>
-<p>🌐 Passionate about <b>full-stack web, mobile & desktop development</b></p>
+<p>⚡ Passionate about <b>full-stack web, mobile & desktop development</b></p>
 <p>🌱 Deep-diving into the <b>React ecosystem</b> and <b>modern JavaScript frameworks</b></p>
-<p>⚡ <b>Fun fact:</b> I turn coffee into code — and bugs into features!</p>
+<p>☕ <b>Fun fact:</b> I turn coffee into code — and bugs into features!</p>
 
 ### 🎯 Current Focus
 
@@ -26,7 +26,7 @@
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 👨‍💻 Tech Stack & Tools
 
 ### Design
 <p>
@@ -73,7 +73,7 @@
 
 ---
 
-## 📫 Let's Connect!
+## 🤝🏻 Let's Connect!
 
 <div align="center">
 
