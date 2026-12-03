@@ -4,7 +4,6 @@
 ## I'm Saifeddin Triki — Intermediate Full-Stack Developer
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=745&lines=Web+%7C+Desktop+%7C+Mobile;Always+learning+new+things!;Fun+fact:+I+turn+coffee+☕+into+code+—+and+bugs+into+features!" alt="Typing SVG" />
-
 </div>
 
 ---
