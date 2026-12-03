@@ -1,41 +1,33 @@
 <div align="center">
 
 # Hi there! <img src="https://user-images.githubusercontent.com/42378118/110234147-e3259600-7f4e-11eb-95be-0c4047144dea.gif" width="30">
-## I'm Saifeddin Triki — Full-Stack Developer 💻
+## I'm Saifeddin Triki — Intermediate Full-Stack Developer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Web+%7C+Desktop+%7C+Mobile;Always+learning+new+things!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=745&lines=Web+%7C+Desktop+%7C+Mobile;Always+learning+new+things!;Fun+fact:+I+turn+coffee+☕+into+code+—+and+bugs+into+features!" alt="Typing SVG" />
 
 </div>
 
 ---
 
-## 🙋🏻‍♂️ About Me
+## About
+<p>Full-stack developer with experience in web, desktop, and mobile application development.</p>
 
-<p>🎓 <b>CS student</b> at the Faculty of Sciences of Sfax — Tunisia</p>
-<p>⚡ Passionate about <b>full-stack web, mobile & desktop development</b></p>
-<p>🌱 Deep-diving into the <b>React ecosystem</b> and <b>modern JavaScript frameworks</b></p>
-<p>☕ <b>Fun fact:</b> I turn coffee into code — and bugs into features!</p>
+<p>Computer Science student at the Faculty of Sciences of Sfax, Tunisia.</p>
 
-### 🎯 Current Focus
-
-<p>➶ Building responsive web apps with <b>React</b> and <b>Next.js</b></p>
-<p>➶ Developing cross-platform desktop apps using <b>Electron</b></p>
-<p>➶ Developing mobile apps with <b>React Native</b></p>
-<p>➶ Crafting backends with <b>Node.js</b>, <b>Express</b> </p>
-<p>➶ Working with <b>MongoDB</b> and <b>MySQL</b> for data solutions </p>
+<p>My primary technical stack is based on JavaScript and its ecosystem.</p>
 
 ---
 
-## 👨‍💻 Tech Stack & Tools
-
-### Design
-<p>
-  <img src="https://skillicons.dev/icons?i=figma" alt="Frontend Skills" />
-</p>
+## Tech Stack & Tools
 
 ### Frontend
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs" alt="Frontend Skills" />
+</p>
+
+### Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nextjs" alt="Backend Skills" />
 </p>
 
 ### Desktop
@@ -45,22 +37,22 @@
 
 ### Mobile
 <p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React Native" width="48" height="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original-wordmark.svg" alt="React Native" width="48" height="48"/>
 </p>
 
-### Backend
+### Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Skills" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase" alt="Databases" />
 </p>
 
-### Databases & Tools
+### Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,git" alt="Databases & Tools" />
+  <img src="https://skillicons.dev/icons?i=git,figma" alt="Tools" />
 </p>
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,python,php,c,java" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=java,c,python,html,css,js,php" alt="Programming Languages" />
 </p>
 
 ---
@@ -69,9 +61,9 @@
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-saifeddin.triki%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saifeddin.triki@gmail.com)
+[![Email](https://img.shields.io/badge/Email-saifeddin.triki%40gmail.com-yellow?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saifeddin.triki@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Saifeddin_Triki-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saifeddintriki/)
-[![GitHub](https://img.shields.io/badge/GitHub-saiftriki-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saiftriki)
+[![GitHub](https://img.shields.io/badge/GitHub-saiftriki-gray?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saiftriki)
 
 </div>
 
@@ -79,8 +71,7 @@
 
 <div align="center">
 
-### 💡 *"Code is like humor. When you have to explain it, it's bad."* — Cory House
-
-<img src="https://komarev.com/ghpvc/?username=saiftriki&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
+### 💡 *"Build with purpose. Design with simplicity."*
+<!-- <img src="https://komarev.com/ghpvc/?username=saiftriki&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" /> -->
 
 </div>
