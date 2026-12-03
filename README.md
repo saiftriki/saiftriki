@@ -10,11 +10,12 @@
 ---
 
 ## About
-<p>Full-stack developer with experience in web, desktop, and mobile application development.</p>
 
-<p>Computer Science student at the Faculty of Sciences of Sfax, Tunisia.</p>
+<p>👋 Hi, I'm a full-stack developer who enjoys turning ideas into working products, whether they run in the browser, on the desktop, or in your pocket.</p>
 
-<p>My primary technical stack is based on JavaScript and its ecosystem.</p>
+<p>🎓 Computer Science student at the Faculty of Sciences of Sfax, Tunisia, where I'm building a strong foundation in software engineering and information systems.</p>
+
+<p>⚡ JavaScript is my home base. I love its ecosystem and use it to build fast, modern, end-to-end applications.</p>
 
 ---
 
