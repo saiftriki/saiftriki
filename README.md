@@ -10,11 +10,11 @@
 
 ## About
 
-<p><img src="https://api.iconify.design/lucide/layers.svg?color=%230277bd" width="18" height="18" align="absmiddle" alt="" />&nbsp; Full-stack developer with hands-on experience across web, desktop, and mobile platforms, focused on clean, maintainable, user-friendly software.</p>
+<p><img src="https://api.iconify.design/lucide/layers.svg?color=%230277cb" width="18" height="18" align="absmiddle" alt="" />&nbsp; Full-stack developer with hands-on experience across web, desktop, and mobile platforms, focused on clean, maintainable, user-friendly software.</p>
 
-<p><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%230277bd" width="18" height="18" align="absmiddle" alt="" />&nbsp; Computer Science student at the Faculty of Sciences of Sfax, Tunisia, where I'm building a strong foundation in software engineering and information systems.</p>
+<p><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%230277cb" width="18" height="18" align="absmiddle" alt="" />&nbsp; Computer Science student at the Faculty of Sciences of Sfax, Tunisia, where I'm building a strong foundation in software engineering and information systems.</p>
 
-<p><img src="https://api.iconify.design/lucide/terminal.svg?color=%230277bd" width="18" height="18" align="absmiddle" alt="" />&nbsp; My core stack is JavaScript and its ecosystem, and I'm always exploring new tools to build better products.</p>
+<p><img src="https://api.iconify.design/lucide/terminal.svg?color=%230277cb" width="18" height="18" align="absmiddle" alt="" />&nbsp; My core stack is JavaScript and its ecosystem, and I'm always exploring new tools to build better products.</p>
 
 ---
 
@@ -57,7 +57,7 @@
 
 ---
 <!--🤝🏻-->
-## <img src="https://api.iconify.design/lucide/handshake.svg?color=%230277bd" width="22" height="22" align="absmiddle" alt="" /> Let's Connect!
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%230277cb" width="22" height="22" align="absmiddle" alt="" /> Let's Connect!
 
 <div align="center">
 
