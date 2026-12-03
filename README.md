@@ -71,7 +71,7 @@
 
 <div align="center">
 
-### 💡 *"Build with purpose. Design with simplicity."*
+### 💡 *"Think deeply. Build simply."*
 <!-- <img src="https://komarev.com/ghpvc/?username=saiftriki&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" /> -->
 
 </div>
