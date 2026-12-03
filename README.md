@@ -21,7 +21,7 @@
 <p>➶ Building responsive web apps with <b>React</b> and <b>Next.js</b></p>
 <p>➶ Developing cross-platform desktop apps using <b>Electron</b></p>
 <p>➶ Developing mobile apps with <b>React Native</b></p>
-<p>➶ Crafting backends with <b>Node.js</b>, <b>Express</b> & <b>PHP</b></p>
+<p>➶ Crafting backends with <b>Node.js</b>, <b>Express</b> </p>
 <p>➶ Working with <b>MongoDB</b> and <b>MySQL</b> for data solutions </p>
 
 ---
