@@ -56,8 +56,8 @@
 </p>
 
 ---
-
-## 🤝🏻 Let's Connect!
+<!--🤝🏻-->
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%230277bd" width="22" height="22" align="absmiddle" alt="" /> Let's Connect!
 
 <div align="center">
 
@@ -70,8 +70,9 @@
 ---
 
 <div align="center">
-
-### 💡 *"Think deeply. Build simply."*
+<!--💡-->
+  
+### <img src="https://api.iconify.design/lucide/lightbulb.svg?color=%23eab308" width="22" height="22" align="absmiddle" alt="" /> *"Think deeply, Build simply."*
 <!-- <img src="https://komarev.com/ghpvc/?username=saiftriki&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" /> -->
 
 </div>
